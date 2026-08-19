@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>OG 縮圖產生器 — 徐毓翎 Nemo</title>
+<!-- 用 Chrome 以 1200x630 截圖此頁，輸出為 assets/og.jpg
+     指令見本資料夾的 README -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  width:1200px; height:630px; overflow:hidden;
+  font-family:Inter,'Noto Sans TC',sans-serif;
+  background:#1f1a16; color:#f7f1e8;
+  position:relative; display:flex;
+}
+/* 左上暖光，讓深底不死板 */
+body::before {
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(72% 92% at 6% -4%, rgba(192,122,78,.28), transparent 62%);
+}
+.left {
+  width:680px; padding:78px; z-index:3;
+  display:flex; flex-direction:column; justify-content:center;
+}
+.eyebrow {
+  font-size:14px; font-weight:700; letter-spacing:.34em;
+  color:#d4915f; text-transform:uppercase; margin-bottom:28px;
+}
+h1 { font-size:82px; font-weight:900; letter-spacing:-.03em; line-height:1.05; margin-bottom:22px; }
+.role { font-size:26px; font-weight:500; color:#b3a190; letter-spacing:.01em; margin-bottom:46px; }
+.stats { display:flex; border-top:1px solid rgba(247,241,232,.18); padding-top:36px; }
+.stat { padding-right:56px; margin-right:56px; border-right:1px solid rgba(247,241,232,.18); }
+.stat:last-child { border:0; margin:0; padding:0; }
+.stat .n { font-size:48px; font-weight:800; letter-spacing:-.025em; line-height:1; }
+.stat .k {
+  font-size:13px; font-weight:700; letter-spacing:.22em;
+  color:#a2917e; text-transform:uppercase; margin-top:12px;
+}
+.right { position:absolute; right:0; top:0; width:540px; height:630px; }
+.right img { width:100%; height:100%; object-fit:cover; }
+/* 讓照片左緣融進底色，不出現生硬的直線 */
+.right::after {
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(to right,#1f1a16 0%, rgba(31,26,22,.55) 30%, transparent 70%);
+}
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="eyebrow">Media Kit · 品牌合作提案</div>
+    <h1>徐毓翎 Nemo</h1>
+    <div class="role">創作歌手 × Twitch 實況主</div>
+    <div class="stats">
+      <div class="stat"><div class="n">10.7K</div><div class="k">Instagram</div></div>
+      <div class="stat"><div class="n">13K</div><div class="k">Twitch</div></div>
+    </div>
+  </div>
+  <div class="right"><img src="../assets/portrait.jpg" alt=""></div>
+</body>
+</html>
