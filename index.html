@@ -570,13 +570,13 @@
 
         /* 發牌動畫：從一疊散開成扇形 */
         @keyframes deck-deal {
-            from { transform: translateX(calc((3 - var(--i)) * var(--step))) rotate(-5deg) scale(0.93); }
+            from { transform: translateX(calc((4 - var(--i)) * var(--step))) rotate(-5deg) scale(0.93); }
         }
 
         @media (min-width: 1024px) {
             .deck {
                 --cw: 150px;
-                --step: 116px;
+                --step: 96px;
                 display: flex;
                 justify-content: center;
                 align-items: flex-start;
@@ -601,7 +601,7 @@
 
             /* 捲到之前：收成一疊 */
             .deck:not(.active) .deck-card {
-                transform: translateX(calc((3 - var(--i)) * var(--step))) rotate(-5deg) scale(0.93);
+                transform: translateX(calc((4 - var(--i)) * var(--step))) rotate(-5deg) scale(0.93);
                 transition: none;
             }
             /* 捲進畫面：依序發牌，animation 結束後交還給 transition 處理 hover */
@@ -625,7 +625,7 @@
             .deck-card:hover .deck-media { box-shadow: 0 40px 80px rgba(43,36,30,0.3); }
         }
         @media (min-width: 1280px) {
-            .deck { --cw: 190px; --step: 152px; }
+            .deck { --cw: 190px; --step: 124px; }
             .deck-media { border-radius: 22px; }
             .deck-title { font-size: 14px; }
             .deck-label { padding: 38px 15px 15px; }
@@ -863,6 +863,8 @@
         <div class="max-w-7xl mx-auto px-6 reveal">
             <h2 class="text-[10px] md:text-[13px] font-bold uppercase tracking-[0.3em] text-gray-400 mb-8 lg:mb-12 text-center">Brand Partnerships</h2>
             <div class="flex flex-wrap justify-center gap-4 lg:gap-6">
+                <span class="brand-tag">Havit</span>
+                <span class="brand-tag">Divoom</span>
                 <span class="brand-tag">Snickers</span>
                 <span class="brand-tag">羅技 Logitech</span>
                 <span class="brand-tag">XROUND</span>
@@ -1004,10 +1006,32 @@
             </div>
 
             <div class="deck">
-                <a href="https://www.instagram.com/reel/DOqBRpZERLf/" target="_blank" rel="noopener" class="deck-card" style="--i:0; --rot:-7.5deg; --dy:16px" aria-label="火鍋店 餐廳介紹">
+                <a href="https://www.instagram.com/reel/Dcuu_dUxdEo/" target="_blank" rel="noopener" class="deck-card" style="--i:0; --rot:-10deg; --dy:24px" aria-label="Havit 產品開箱">
+                    <div class="deck-media">
+                        <span class="deck-tag">產品開箱</span>
+                        <img src="assets/work-1.jpg" alt="Havit 產品開箱" loading="lazy" width="608" height="1080">
+                        <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
+                        <div class="deck-label">
+                            <span class="deck-title">Havit</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/reel/DckkujgxTgn/" target="_blank" rel="noopener" class="deck-card" style="--i:1; --rot:-7.5deg; --dy:15px" aria-label="Divoom 產品開箱">
+                    <div class="deck-media">
+                        <span class="deck-tag">產品開箱</span>
+                        <img src="assets/work-2.jpg" alt="Divoom 產品開箱" loading="lazy" width="608" height="1080">
+                        <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
+                        <div class="deck-label">
+                            <span class="deck-title">Divoom</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.instagram.com/reel/DOqBRpZERLf/" target="_blank" rel="noopener" class="deck-card" style="--i:2; --rot:-5deg; --dy:8px" aria-label="火鍋店 餐廳介紹">
                     <div class="deck-media">
                         <span class="deck-tag">餐廳介紹</span>
-                        <img src="assets/work-1.jpg" alt="火鍋店 餐廳介紹" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-3.jpg" alt="火鍋店 餐廳介紹" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">火鍋店</span>
@@ -1015,10 +1039,10 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/reel/DUaYsXNEZoo/" target="_blank" rel="noopener" class="deck-card" style="--i:1; --rot:-5deg; --dy:8px" aria-label="Snickers 產品開箱">
+                <a href="https://www.instagram.com/reel/DUaYsXNEZoo/" target="_blank" rel="noopener" class="deck-card" style="--i:3; --rot:-2.5deg; --dy:2px" aria-label="Snickers 產品開箱">
                     <div class="deck-media">
                         <span class="deck-tag">產品開箱</span>
-                        <img src="assets/work-2.jpg" alt="Snickers 產品開箱" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-4.jpg" alt="Snickers 產品開箱" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">Snickers</span>
@@ -1026,10 +1050,10 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/reel/DOyIKU_E_lH/" target="_blank" rel="noopener" class="deck-card" style="--i:2; --rot:-2.5deg; --dy:2px" aria-label="越野車 旅行體驗">
+                <a href="https://www.instagram.com/reel/DOyIKU_E_lH/" target="_blank" rel="noopener" class="deck-card" style="--i:4; --rot:0deg; --dy:0px" aria-label="越野車 旅行體驗">
                     <div class="deck-media">
                         <span class="deck-tag">旅行體驗</span>
-                        <img src="assets/work-3.jpg" alt="越野車 旅行體驗" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-5.jpg" alt="越野車 旅行體驗" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">越野車</span>
@@ -1037,10 +1061,10 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/p/DITNVlMSPDN/" target="_blank" rel="noopener" class="deck-card" style="--i:3; --rot:0deg; --dy:0px" aria-label="黎明再現 遊戲介紹">
+                <a href="https://www.instagram.com/p/DITNVlMSPDN/" target="_blank" rel="noopener" class="deck-card" style="--i:5; --rot:2.5deg; --dy:2px" aria-label="黎明再現 遊戲介紹">
                     <div class="deck-media">
                         <span class="deck-tag">遊戲介紹</span>
-                        <img src="assets/work-4.jpg" alt="黎明再現 遊戲介紹" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-6.jpg" alt="黎明再現 遊戲介紹" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">黎明再現</span>
@@ -1048,10 +1072,10 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/p/DG0R8-ASl0b/" target="_blank" rel="noopener" class="deck-card" style="--i:4; --rot:2.5deg; --dy:2px" aria-label="羅技 Logitech 產品開箱">
+                <a href="https://www.instagram.com/p/DG0R8-ASl0b/" target="_blank" rel="noopener" class="deck-card" style="--i:6; --rot:5deg; --dy:8px" aria-label="羅技 Logitech 產品開箱">
                     <div class="deck-media">
                         <span class="deck-tag">產品開箱</span>
-                        <img src="assets/work-5.jpg" alt="羅技 Logitech 產品開箱" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-7.jpg" alt="羅技 Logitech 產品開箱" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">羅技 Logitech</span>
@@ -1059,10 +1083,10 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/p/DP0wbNVkdF-/" target="_blank" rel="noopener" class="deck-card" style="--i:5; --rot:5deg; --dy:8px" aria-label="輝葉良品 產品開箱">
+                <a href="https://www.instagram.com/p/DP0wbNVkdF-/" target="_blank" rel="noopener" class="deck-card" style="--i:7; --rot:7.5deg; --dy:15px" aria-label="輝葉良品 產品開箱">
                     <div class="deck-media">
                         <span class="deck-tag">產品開箱</span>
-                        <img src="assets/work-6.jpg" alt="輝葉良品 產品開箱" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-8.jpg" alt="輝葉良品 產品開箱" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">輝葉良品</span>
@@ -1070,10 +1094,10 @@
                     </div>
                 </a>
 
-                <a href="https://www.instagram.com/p/DRwcZLJEfzl/" target="_blank" rel="noopener" class="deck-card" style="--i:6; --rot:7.5deg; --dy:16px" aria-label="XROUND 產品開箱">
+                <a href="https://www.instagram.com/p/DRwcZLJEfzl/" target="_blank" rel="noopener" class="deck-card" style="--i:8; --rot:10deg; --dy:24px" aria-label="XROUND 產品開箱">
                     <div class="deck-media">
                         <span class="deck-tag">產品開箱</span>
-                        <img src="assets/work-7.jpg" alt="XROUND 產品開箱" loading="lazy" width="608" height="1080">
+                        <img src="assets/work-9.jpg" alt="XROUND 產品開箱" loading="lazy" width="608" height="1080">
                         <span class="deck-play"><svg class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>觀看影片</span>
                         <div class="deck-label">
                             <span class="deck-title">XROUND</span>
